@@ -1,1 +1,1 @@
-https://drive.google.com/file/d/1YEPdlk8KKcDGOttCXRg5vfwjjN4TUqFM/view?usp=sharing
+https://drive.google.com/file/d/1YEPdlk8KKcDGOttCXRg5vfwjjN4TUqFM/view
