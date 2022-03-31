@@ -11,7 +11,7 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| ![mockupcalificaciones]![](https://drive.google.com/file/d/1yeyuLvTeUdWlEDqLxL_dgF8gak7CsOJl/view)|
+| Mockup| ![](https://user-images.githubusercontent.com/101824429/161103636-b66944df-cc39-45d5-8d03-f2f9c908c076.PNG)
 
 ## Flujo
 
