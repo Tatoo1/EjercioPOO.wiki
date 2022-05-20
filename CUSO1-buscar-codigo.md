@@ -16,13 +16,13 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
-| 2. Hacer click sobre botón "Buscar"| 
-| 3. Validar que el codigo sea un codigo valido  |
-|5. General el código y el nombre del estudiante | 
+| 2. Hacer click sobre botón "Buscar"| El sistema busca el codigo del estudiante |
+| 3. Validar que el codigo sea un codigo valido  |Si el codigo es valido mostrar el estudiante y su materia|
+|5. General el código y el nombre del estudiante | |
 
 ## Excepciones
 | Actor | Sistema|
 | -----| ---- |
 | 1. Codigo no valido y/o incompleto |  Se muestra un mensaje que diga que el codigo no es valido|
-| 2. Campo vacio"||  Se muestra un mensaje diciendo que el campo esta vacio |
+| 2. Campo vacio |  Se muestra un mensaje que diga que el campo esta vacio|
 
