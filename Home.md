@@ -8,4 +8,5 @@ El docente pondra cuatro calificaciones en cada materia con sus respectivos porc
 | Requerimientos | Versión |
 |------|-----|
 | JDK |1.8 o superior|
-
+| JUnit |4|
+| Gestor Archivos |2|
