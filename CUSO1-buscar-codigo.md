@@ -9,8 +9,7 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| ![](https://user-images.githubusercontent.com/101824429/169588626-0b2cb8ef-d6fc-4350-b2cc-e2ec7e2a2df2.png)
-
+| Mockup| ![](https://user-images.githubusercontent.com/101824429/170132964-60069e69-9252-4097-a6ca-5ec8920faa1b.PNG)
 ## Flujo
 
 | Actor | Sistema|
