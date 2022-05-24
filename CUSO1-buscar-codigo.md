@@ -15,8 +15,8 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
-| 2. Hacer click sobre botón "Ingresar codigo"|El sistema adiciona el costo del estudiante |
-| 3. Validar que el codigo sea un codigo valido  |Si el codigo es valido, registrar la materia del estudiante|
+| 2. Hacer click sobre botón "Ingresar codigo"|El sistema adiciona el codigo del estudiante |
+| 3. Validar que el codigo sea un codigo valido  |Si el codigo es valido, se procede a registrar la materia del estudiante|
 |5. General el código | |
 
 ## Excepciones
