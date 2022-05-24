@@ -5,7 +5,7 @@
 | Autor | Juan Ramirez  |
 | Nombre | Ingresar calificaciones de una materia y calcular su nota final. |
 | Descripción | Ingresar las calificaciones de un estudiante para determinada materia, con su nombre completo, materia y código con sus respectivos porcentajes (25, 35, 15 y 45) y mostrar su nota final. |
-| Datos entrada| Nombre del estudiante. Código del estudiante. Materia. Calificación con su porcentaje (1:25, 2:35, 3:15 y 4:45) |
+| Datos entrada| Nombre del estudiante. Código del estudiante. Materia. Calificación con su porcentaje (1 = 25, 2 = 35, 3 = 15 y 4 = 45) |
 | Datos salida| Nombre, materia y código del estudiante. Nota final. |
 | Actor |Docente |
 | Requerimiento  base  | RQ01|
