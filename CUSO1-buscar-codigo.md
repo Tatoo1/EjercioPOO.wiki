@@ -1,7 +1,7 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Juan Ramirez  |
-| Nombre | Buscar codigo para encontrar a un estudiante |
+| Nombre | Añadir el codigo para adicionarselo a un estudiante |
 | Descripción | Ingresar un codigo de 6 digitos, validar si es un codigo valido y encontrar el estudiante  |
 | Datos entrada|  Código del estudiante.  |
 | Datos salida| Nombre del estudiante, y codigo |
@@ -16,9 +16,9 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
-| 2. Hacer click sobre botón "Buscar"| El sistema busca el codigo del estudiante |
-| 3. Validar que el codigo sea un codigo valido  |Si el codigo es valido mostrar el estudiante y su materia|
-|5. General el código y el nombre del estudiante | |
+| 2. Hacer click sobre botón "Ingresar codigo"|El sistema adiciona el costo del estudiante |
+| 3. Validar que el codigo sea un codigo valido  |Si el codigo es valido, registrar la materia del estudiante|
+|5. General el código | |
 
 ## Excepciones
 | Actor | Sistema|
