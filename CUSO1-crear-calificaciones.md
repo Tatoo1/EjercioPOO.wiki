@@ -11,7 +11,7 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| ![](https://user-images.githubusercontent.com/101824429/170134277-931f454d-1c76-4666-9596-bfae841ddeb8.PNG https://user-images.githubusercontent.com/101824429/170134399-5b8451ff-525e-49e4-b61b-0e327371ab26.PNG)
+| Mockup| ![](https://user-images.githubusercontent.com/101824429/170134277-931f454d-1c76-4666-9596-bfae841ddeb8.PNG)![] https://user-images.githubusercontent.com/101824429/170134399-5b8451ff-525e-49e4-b61b-0e327371ab26.PNG)
 
 
 
