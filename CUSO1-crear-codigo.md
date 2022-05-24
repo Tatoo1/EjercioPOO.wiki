@@ -16,5 +16,5 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Hacer click sobre botón "Ingrese codigo del estudiante" |  |
-| 2. Introducir manualmente la materia |El sistema adiciona el codigo |
+| 2. Introducir manualmente el codigo |El sistema adiciona el codigo |
 | 3. Generar el codigo|
